@@ -28,10 +28,10 @@
             <HintPath>$(SL_DEPENDENCIES)\0Harmony.dll</HintPath>
         </Reference>
         <Reference Include="Assembly-CSharp">
-            <HintPath>$(SL_REFERENCES)\Assembly-CSharp-Publicized.dll</HintPath>
+            <HintPath>$(SL_REFERENCES)\Assembly-CSharp-publicized.dll</HintPath>
         </Reference>
-        <Reference Include="Assembly-CSharp-firstpass">
-            <HintPath>$(SL_REFERENCES)\Assembly-CSharp-firstpass.dll</HintPath>
+        <Reference Include="DigitalDust">
+            <HintPath>$(SL_REFERENCES)\DigitalDust.dll</HintPath>
         </Reference>
         <Reference Include="CommandSystem.Core">
             <HintPath>$(SL_REFERENCES)\CommandSystem.Core.dll</HintPath>
@@ -39,8 +39,14 @@
         <Reference Include="Mirror">
             <HintPath>$(SL_REFERENCES)\Mirror.dll</HintPath>
         </Reference>
-        <Reference Include="LabAPI">
-            <HintPath>$(SL_REFERENCES)\LabAPI.dll</HintPath>
+        <Reference Include="LabApi">
+            <HintPath>$(SL_REFERENCES)\LabApi.dll</HintPath>
+        </Reference>
+        <Reference Include="LiteNetLib4Mirror">
+            <HintPath>$(SL_REFERENCES)\LiteNetLib4Mirror.dll</HintPath>
+        </Reference>
+        <Reference Include="Northwood.SCPSL">
+            <HintPath>$(SL_REFERENCES)\Northwood.SCPSL-publicized.dll</HintPath>
         </Reference>
         <Reference Include="Pooling">
             <HintPath>$(SL_REFERENCES)\Pooling.dll</HintPath>
